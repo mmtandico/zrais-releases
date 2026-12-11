@@ -10,7 +10,7 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 [![Latest release](https://img.shields.io/github/v/release/mmtandico/zrais-releases?style=flat-square&color=3fb950&label=release)](https://github.com/mmtandico/zrais-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/mmtandico/zrais-releases/total?style=flat-square&color=3fb950)](https://github.com/mmtandico/zrais-releases/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#install)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0078D4?style=flat-square)](#install)
 
 [![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
@@ -29,7 +29,7 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 </div>
 
 > [!NOTE]
-> zrais is early and Windows-first. Installers are on [Releases](https://github.com/mmtandico/zrais-releases/releases/latest); macOS and Linux are on the [roadmap](#roadmap).
+> zrais is early. Installers for Windows and Linux (x64) are on [Releases](https://github.com/mmtandico/zrais-releases/releases/latest); macOS is on the [roadmap](#roadmap).
 
 ## What you get
 
@@ -103,6 +103,8 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 
 ## Install
 
+### Windows
+
 In **PowerShell** on Windows 10/11:
 
 ```powershell
@@ -112,7 +114,20 @@ irm https://github.com/mmtandico/zrais-releases/releases/latest/download/install
 This downloads the latest [release](https://github.com/mmtandico/zrais-releases/releases/latest), checks its SHA-256, installs it for your user (no admin) and starts zrais. Read [install.ps1](https://github.com/mmtandico/zrais-releases/releases/latest/download/install.ps1) first if you like; it is short. You can also download `zrais-x.y.z-setup.exe` from Releases and run it yourself.
 
 > [!NOTE]
-> The installer is not code-signed yet, so Windows SmartScreen may warn when you run the `.exe` by hand.
+> The Windows installer is not code-signed yet, so Windows SmartScreen may warn when you run the `.exe` by hand.
+
+### Linux (x64)
+
+In a terminal:
+
+```sh
+curl -fsSL https://github.com/mmtandico/zrais-releases/releases/latest/download/install.sh | sh
+```
+
+This downloads the latest release and checks its SHA-256. On Debian, Ubuntu and their relatives it installs the `.deb` with apt (it asks for your password); run the command again to update. Elsewhere it puts the AppImage in `~/.local/bin` with a menu entry, and the AppImage updates itself. Read [install.sh](https://github.com/mmtandico/zrais-releases/releases/latest/download/install.sh) first if you like. You can also download the `.deb` or `.AppImage` from Releases yourself.
+
+> [!NOTE]
+> The AppImage needs FUSE 2 (`libfuse2`, or `fuse-libs` on Fedora). Saving API keys or staying signed in needs a keyring (GNOME Keyring or KWallet); without one, zrais refuses to store them.
 
 <a id="quick-tour"></a>
 
@@ -192,7 +207,8 @@ Values in this file are plain text. Don't commit real secrets.
 - [ ] Workspace search (ripgrep)
 - [ ] Inline AI completions
 - [ ] Debugging (DAP)
-- [ ] macOS and Linux
+- [x] Linux (x64)
+- [ ] macOS
 
 ## Security
 
