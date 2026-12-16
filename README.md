@@ -22,9 +22,9 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 
 <br />
 
-<img src="docs/images/canvas.png" alt="zrais: an editor, a terminal, an API request and a database query as cards on one canvas" width="100%" />
+<img src="docs/images/canvas.png" alt="zrais: an editor, a terminal, an API request, a database query and a live preview as cards on one canvas" width="100%" />
 
-<sub>One canvas, many cards: code, a terminal, an API request and a database query, with run &amp; test, git and problems on the right.</sub>
+<sub>One canvas, many cards: code, a terminal, an API request, a database query and the running app, with run &amp; test, git and problems on the right.</sub>
 
 </div>
 
@@ -90,12 +90,36 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/editor.png" alt="Monaco editor card with TypeScript language server" /></td>
-    <td width="50%"><img src="docs/images/database.png" alt="Database query card filling the canvas" /></td>
+    <td width="50%"><img src="docs/images/agent-asks.png" alt="Claude Code and Codex in terminals, with the activity panel showing one waiting for an answer" /></td>
+    <td width="50%"><img src="docs/images/workspaces.png" alt="A second project with its own terminal and agent, next to the other workspace tabs" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Agents</b>: run Claude Code, Codex and others side by side; zrais tells you when one needs an answer</sub></td>
+    <td align="center"><sub><b>Workspaces</b>: several projects open at once, each in its own tab</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/editor.png" alt="Monaco editor cards with TypeScript language server" /></td>
+    <td width="50%"><img src="docs/images/terminals.png" alt="A split PowerShell card, Command Prompt and a test run on the canvas" /></td>
   </tr>
   <tr>
     <td align="center"><sub><b>Editor</b>: Monaco with real language servers and a Run button per card</sub></td>
+    <td align="center"><sub><b>Terminals</b>: every shell you use, in split panes</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/testing.png" alt="Smoke, performance and load tests with their logs" /></td>
+    <td width="50%"><img src="docs/images/database.png" alt="Database query card" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Testing</b>: smoke, E2E, visual, performance and load tests, one button each</sub></td>
     <td align="center"><sub><b>Database</b>: query PostgreSQL, MySQL, SQLite or MongoDB</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/settings-icons.png" alt="Icon settings with nine file icon styles" /></td>
+    <td width="50%"><img src="docs/images/settings-themes.png" alt="Appearance settings with themes and accent colours" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Icons</b>: nine file icon styles</sub></td>
+    <td align="center"><sub><b>Themes</b>: themes, accent colours and your own background</sub></td>
   </tr>
 </table>
 
