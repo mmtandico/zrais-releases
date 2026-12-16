@@ -60,14 +60,14 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
       Problems from the language servers and the app, test runs with failed names and output, API checks, and GitHub Actions runs, in one place on the right.
     </td>
     <td valign="top">
-      <h3>Multi-provider AI</h3>
-      Claude, OpenAI, Gemini or a local Ollama. Chat, explain or edit a selection with a reviewable diff. Keys are encrypted with the OS keychain.
+      <h3>Your own AI agents</h3>
+      Claude Code, Codex, Gemini CLI, Copilot CLI and more, signed in with your own accounts, in terminals or the AI chat. In the chat, agents are told to ask before changing anything unless you tick <b>Allow edits and commands</b>.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>MCP tools</h3>
-      Connect stdio or HTTP MCP servers; the AI can call their tools, and every call waits for your approval.
+      <h3>MCP servers</h3>
+      List the project's stdio and HTTP MCP servers, start one with a click and see the tools it offers.
     </td>
     <td valign="top">
       <h3>Git</h3>
@@ -159,7 +159,7 @@ This downloads the latest release and checks its SHA-256. On Debian, Ubuntu and 
 
 1. **Open Folder** (top left) picks the workspace. Click files in the explorer to open them as cards.
 2. **new terminal** / **new request** in the canvas bar add terminal and API cards.
-3. **AI chat** in the canvas bar opens the chat card. Set a key under **settings** there, then ask away, or select code and press **Ctrl+I**.
+3. **AI chat** in the canvas bar opens the chat card. Pick an agent you have installed and signed in to, then ask away, or select code and press **Ctrl+I**.
 4. In an API card, add checks such as `status == 200` or `json user.id exists`; results show in the card and in **Results**.
 
 | Keys                           | Action                                                  |
