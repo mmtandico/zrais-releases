@@ -22,9 +22,9 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 
 <br />
 
-<img src="docs/images/canvas.png" alt="zrais: an editor, a terminal, an API request and a database query as cards on one canvas" width="100%" />
+<img src="docs/images/canvas.png" alt="zrais: an editor, a terminal, an API request, a database query and a live preview as cards on one canvas" width="100%" />
 
-<sub>One canvas, many cards: code, a terminal, an API request and a database query, with run &amp; test, git and problems on the right.</sub>
+<sub>One canvas, many cards: code, a terminal, an API request, a database query and the running app, with run &amp; test, git and problems on the right.</sub>
 
 </div>
 
@@ -60,14 +60,14 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
       Problems from the language servers and the app, test runs with failed names and output, API checks, and GitHub Actions runs, in one place on the right.
     </td>
     <td valign="top">
-      <h3>Multi-provider AI</h3>
-      Claude, OpenAI, Gemini or a local Ollama. Chat, explain or edit a selection with a reviewable diff. Keys are encrypted with the OS keychain.
+      <h3>Your own AI agents</h3>
+      Claude Code, Codex, Gemini CLI, Copilot CLI and more, signed in with your own accounts, in terminals or the AI chat. In the chat, agents are told to ask before changing anything unless you tick <b>Allow edits and commands</b>.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>MCP tools</h3>
-      Connect stdio or HTTP MCP servers; the AI can call their tools, and every call waits for your approval.
+      <h3>MCP servers</h3>
+      List the project's stdio and HTTP MCP servers, start one with a click and see the tools it offers.
     </td>
     <td valign="top">
       <h3>Git</h3>
@@ -90,12 +90,36 @@ Editors, terminals, AI, MCP, git, databases and an API client, side by side.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/editor.png" alt="Monaco editor card with TypeScript language server" /></td>
-    <td width="50%"><img src="docs/images/database.png" alt="Database query card filling the canvas" /></td>
+    <td width="50%"><img src="docs/images/agent-asks.png" alt="Claude Code and Codex in terminals, with the activity panel showing one waiting for an answer" /></td>
+    <td width="50%"><img src="docs/images/workspaces.png" alt="A second project with its own terminal and agent, next to the other workspace tabs" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Agents</b>: run Claude Code, Codex and others side by side; zrais tells you when one needs an answer</sub></td>
+    <td align="center"><sub><b>Workspaces</b>: several projects open at once, each in its own tab</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/editor.png" alt="Monaco editor cards with TypeScript language server" /></td>
+    <td width="50%"><img src="docs/images/terminals.png" alt="A split PowerShell card, Command Prompt and a test run on the canvas" /></td>
   </tr>
   <tr>
     <td align="center"><sub><b>Editor</b>: Monaco with real language servers and a Run button per card</sub></td>
+    <td align="center"><sub><b>Terminals</b>: every shell you use, in split panes</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/testing.png" alt="Smoke, performance and load tests with their logs" /></td>
+    <td width="50%"><img src="docs/images/database.png" alt="Database query card" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Testing</b>: smoke, E2E, visual, performance and load tests, one button each</sub></td>
     <td align="center"><sub><b>Database</b>: query PostgreSQL, MySQL, SQLite or MongoDB</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/settings-icons.png" alt="Icon settings with nine file icon styles" /></td>
+    <td width="50%"><img src="docs/images/settings-themes.png" alt="Appearance settings with themes and accent colours" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Icons</b>: nine file icon styles</sub></td>
+    <td align="center"><sub><b>Themes</b>: themes, accent colours and your own background</sub></td>
   </tr>
 </table>
 
@@ -135,7 +159,7 @@ This downloads the latest release and checks its SHA-256. On Debian, Ubuntu and 
 
 1. **Open Folder** (top left) picks the workspace. Click files in the explorer to open them as cards.
 2. **new terminal** / **new request** in the canvas bar add terminal and API cards.
-3. **AI chat** in the canvas bar opens the chat card. Set a key under **settings** there, then ask away, or select code and press **Ctrl+I**.
+3. **AI chat** in the canvas bar opens the chat card. Pick an agent you have installed and signed in to, then ask away, or select code and press **Ctrl+I**.
 4. In an API card, add checks such as `status == 200` or `json user.id exists`; results show in the card and in **Results**.
 
 | Keys                           | Action                                                  |
